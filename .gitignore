@@ -1,0 +1,12 @@
+# personal data and output
+data/
+reports/
+*.xlsx
+*.html
+!docs/*.html
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store

@@ -1,0 +1,208 @@
+{
+  "_comment": "Edit this file to change what the radar looks for. Keywords are matched case-insensitively.",
+  "title_keywords": [
+    "qa",
+    "quality assurance",
+    "quality engineer",
+    "quality analyst",
+    "tester",
+    "testing",
+    "test engineer",
+    "test analyst",
+    "test automation",
+    "automation engineer",
+    "automation tester",
+    "sdet",
+    "software development engineer in test",
+    "qa automation",
+    "qe ",
+    "quality engineering",
+    "playwright",
+    "selenium",
+    "cypress",
+    "data quality",
+    "uat",
+    "test lead",
+    "qa lead",
+    "qa manager",
+    "manual tester",
+    "game tester",
+    "release engineer"
+  ],
+  "title_exclude": [
+    "quality control inspector",
+    "food",
+    "nurse",
+    "clinical",
+    "medical device",
+    "manufacturing quality",
+    "pharma",
+    "laboratory",
+    "welding",
+    "construction",
+    "civil",
+    "mechanical",
+    "chemist",
+    "warehouse",
+    "a/b testing",
+    "penetration tester",
+    "pentest"
+  ],
+  "good_locations": [
+    "worldwide",
+    "anywhere",
+    "global",
+    "africa",
+    "nigeria",
+    "lagos",
+    "abuja",
+    "emea",
+    "international",
+    "wat",
+    "gmt+1",
+    "utc+1",
+    "west africa"
+  ],
+  "cv_skills": {
+    "playwright": 3,
+    "selenium": 2,
+    "postman": 2,
+    "api": 2,
+    "pytest": 2,
+    "python": 2,
+    "sql": 2,
+    "javascript": 1,
+    "typescript": 1,
+    "automation": 2,
+    "manual": 1,
+    "exploratory": 1,
+    "regression": 1,
+    "e2e": 1,
+    "end-to-end": 1,
+    "jira": 1,
+    "fintech": 3,
+    "payments": 2,
+    "banking": 2,
+    "web3": 3,
+    "blockchain": 2,
+    "crypto": 2,
+    "gaming": 2,
+    "game": 1,
+    "data quality": 3,
+    "data validation": 2,
+    "etl": 1,
+    "mongodb": 1,
+    "mysql": 1,
+    "agile": 1,
+    "github actions": 1,
+    "ci/cd": 1,
+    "mobile": 1,
+    "ai": 1,
+    "prediction market": 3,
+    "trading": 2
+  },
+  "greenhouse": [
+    "andela",
+    "flutterwave",
+    "paystack",
+    "chipper",
+    "kuda",
+    "moniepoint",
+    "gitlab",
+    "coinbase",
+    "stripe",
+    "remote",
+    "deel",
+    "okx",
+    "consensys",
+    "chainalysis",
+    "binance"
+  ],
+  "lever": [
+    "palmpay",
+    "yellowcard",
+    "cowrywise",
+    "piggyvest",
+    "interswitch",
+    "kudabank",
+    "wave",
+    "fairmoney",
+    "teamapt",
+    "binance"
+  ],
+  "ashby": [
+    "deel",
+    "kraken.com",
+    "ramp",
+    "mercury",
+    "polymarket",
+    "kalshi",
+    "linear",
+    "supabase",
+    "posthog",
+    "zapier"
+  ],
+  "reddit_subs": [
+    "QualityAssurance",
+    "softwaretesting",
+    "forhire",
+    "jobbit",
+    "RemoteJobs",
+    "remotejs",
+    "techjobs",
+    "WorkOnline",
+    "Nigeria"
+  ],
+  "linkedin_searches": [
+    {
+      "keywords": "QA Engineer",
+      "location": "Nigeria"
+    },
+    {
+      "keywords": "Software Tester",
+      "location": "Nigeria"
+    },
+    {
+      "keywords": "Test Automation",
+      "location": "Nigeria"
+    },
+    {
+      "keywords": "QA Engineer",
+      "location": "Worldwide",
+      "remote": true
+    },
+    {
+      "keywords": "QA Automation Engineer",
+      "location": "Worldwide",
+      "remote": true
+    },
+    {
+      "keywords": "SDET",
+      "location": "Worldwide",
+      "remote": true
+    },
+    {
+      "keywords": "QA Engineer",
+      "location": "Europe, Middle East and Africa",
+      "remote": true
+    }
+  ],
+  "linkedin_days": 3,
+  "serpapi_queries": [
+    {
+      "engine": "google_jobs",
+      "q": "QA engineer",
+      "location": "Nigeria"
+    },
+    {
+      "engine": "google_jobs",
+      "q": "remote QA automation engineer"
+    },
+    {
+      "engine": "google",
+      "q": "hiring \"QA\" OR \"tester\" OR \"SDET\" site:x.com",
+      "tbs": "qdr:w"
+    }
+  ],
+  "max_age_days": 21
+}
